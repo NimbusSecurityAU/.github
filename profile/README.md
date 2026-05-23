@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Nimbus Security"/>
+![Nimbus Security](./banner.png)
 
 <div align="center">
 
